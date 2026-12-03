@@ -43,7 +43,7 @@
 <h3 align="center">my 2026 in code</h3>
 <p align="center">
   <a href="https://git-wrapped.com/2026/asigdel29">
-    <img src="https://git-wrapped.com/api/github/wrapped-card?username=asigdel29&theme=0" alt="@asigdel29's GitHub Wrapped 2026" width="600" />
+    <img src="https://raw.githubusercontent.com/asigdel29/asigdel29/main/2-git-wrapped-2026.png" alt="@asigdel29's GitHub Wrapped 2026" width="600" />
   </a>
 </p>
 
