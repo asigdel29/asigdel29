@@ -31,7 +31,7 @@
 
 <p align="center">
   <sub>gentle in peace, terrifying in reviews</sub><br/>
-  <sub>submit the PR and step away slowly</sub><br/>
+  <sub>cannot let slop get in</sub><br/>
 </p>
 
 <h3 align="center">slop cleanup contributions in the last year</h3>
