@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <sub>not really engineering anymore, just commanding multiple agents</sub><br/>
+  <sub>not really coding anymore, just commanding multiple agents</sub><br/>
   <sub>cognitive scientist by philosophy and training</sub><br/>
 </p>
 
