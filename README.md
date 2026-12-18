@@ -49,7 +49,8 @@
 <h3 align="center">my agent wrapped</h3>
 <p align="center">
   <a href="https://cxo.dev/wrapped">
-    <img src="agent-wrapped-2026-card.png" alt="@asigdel29's AI Wrapped 2026: 56.83B tokens, 4,946 commits, 236 active days" width="600" />
+    <img src="agent-wrapped-2026-cover.png" alt="@asigdel29's AI Wrapped 2026 cover: 56.8B tokens burned" height="300" />
+    <img src="agent-wrapped-2026-card.png" alt="@asigdel29's AI Wrapped 2026: 56.83B tokens, 4,946 commits, 236 active days" height="300" />
   </a>
 </p>
 
