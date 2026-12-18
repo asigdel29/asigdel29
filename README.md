@@ -39,10 +39,17 @@
   <img src="https://raw.githubusercontent.com/asigdel29/asigdel29/output/slop-graph.svg" alt="Lines of code deleted per day over the last year" />
 </p>
 
-<h3 align="center">my 2026 in code</h3>
+<h3 align="center">my git wrapped</h3>
 <p align="center">
   <a href="https://git-wrapped.com/2026/asigdel29">
-    <img src="https://raw.githubusercontent.com/asigdel29/asigdel29/main/5-git-wrapped-2026-card.png" alt="@asigdel29's GitHub Wrapped 2026" width="600" />
+    <img src="git-wrapped-2026-card.png" alt="@asigdel29's GitHub Wrapped 2026" width="600" />
+  </a>
+</p>
+
+<h3 align="center">my agent wrapped</h3>
+<p align="center">
+  <a href="https://cxo.dev/wrapped">
+    <img src="agent-wrapped-2026-card.png" alt="@asigdel29's AI Wrapped 2026: 56.83B tokens, 4,946 commits, 236 active days" width="600" />
   </a>
 </p>
 
