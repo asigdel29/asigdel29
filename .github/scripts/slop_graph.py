@@ -6,6 +6,8 @@ Needs GH_TOKEN with `repo` scope (+ org access) to see private repos.
 import datetime as dt
 import json
 import os
+import time
+import urllib.error
 import urllib.request
 from collections import Counter
 
@@ -13,15 +15,26 @@ TOKEN = os.environ["GH_TOKEN"]
 OUT = "slop-graph.svg"
 # ponytail: all-or-nothing per commit (skips vendored/generated dumps); filter paths per file if totals look off.
 MAX_COMMIT_DELETIONS = 50_000
+# GitHub computes `deletions` per commit inside the request; 100 per page now times out (502) on busy repos.
+HISTORY_PAGE_SIZE = 25
+RETRIES = 5
 
 
 def gql(query, **variables):
+    """Run one GraphQL query; retry 5xx, since GitHub times out on pages whose diff stats are slow to compute."""
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=json.dumps({"query": query, "variables": variables}).encode(),
         headers={"Authorization": f"bearer {TOKEN}"},
     )
-    body = json.load(urllib.request.urlopen(req))
+    for attempt in range(RETRIES):
+        try:
+            body = json.load(urllib.request.urlopen(req))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == RETRIES - 1:
+                raise
+            time.sleep(2**attempt)
     if "errors" in body:
         raise SystemExit(body["errors"])
     return body["data"]
@@ -66,12 +79,12 @@ def author_and_repos(since):
 def commits(repo, author_id, since):
     owner, name = repo.split("/")
     return paginate(
-        """query($owner: String!, $name: String!, $author: ID!, $since: GitTimestamp!, $cursor: String) {
+        """query($owner: String!, $name: String!, $author: ID!, $since: GitTimestamp!, $first: Int!, $cursor: String) {
           repository(owner: $owner, name: $name) { defaultBranchRef { target { ... on Commit {
-            history(first: 100, after: $cursor, since: $since, author: {id: $author}) {
+            history(first: $first, after: $cursor, since: $since, author: {id: $author}) {
               pageInfo { hasNextPage endCursor } nodes { oid committedDate deletions } } } } } } }""",
         ("repository", "defaultBranchRef", "target", "history"),
-        owner=owner, name=name, author=author_id, since=since,
+        owner=owner, name=name, author=author_id, since=since, first=HISTORY_PAGE_SIZE,
     )
 
 
