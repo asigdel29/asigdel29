@@ -20,9 +20,8 @@
   <img src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="400" />
 </div>
 
-<h3 align="center">Random thoughts I have daily</h3>
-<p align="center"><em>"Someday I fear AI will take all our jobs, today is not gonna be that day"</em></p>
-<p align="center"><em>"Sometimes I code by hand does that mean I can call myself an <b>artisan!"</b> </em></p>
+<h3 align="center">Random thought I have daily</h3>
+<p align="center"><em>"are you cooking because you are him or are you him because you are cooking."</em></p>
 
 <h3 align="center">They also call me</h3>
 <p align="center">
@@ -30,8 +29,7 @@
 </p>
 
 <p align="center">
-  <sub>gentle in peace, terrifying in reviews</sub><br/>
-  <sub>cannot let slop get in</sub><br/>
+  <sub>cannot let slop get merged</sub><br/>
 </p>
 
 <h3 align="center">slop cleanup contributions in the last year</h3>
